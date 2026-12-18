@@ -6,7 +6,6 @@ Final lab for **ECE 206: Contemporary Logic Design** at Princeton University, Fa
 
 🌐 **[Interactive write-up on my portfolio](https://bosunl.github.io/projects/punc)**: decode any instruction and step through the program below.
 
-> **About the source code:** this lab is reused in the course, so the Verilog isn't public. This repo documents the design, the control logic, and the test program. I'm happy to walk through the code in an interview.
 
 ---
 
